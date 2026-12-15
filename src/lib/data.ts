@@ -1,5 +1,7 @@
 // Single source of truth for all site content. Edit here, not in components.
 
+export const siteUrl = "https://prabhat.site";
+
 export const profile = {
   name: "Prabhat Kumar",
   tagline: "Full Stack Developer & AI/ML Engineer",

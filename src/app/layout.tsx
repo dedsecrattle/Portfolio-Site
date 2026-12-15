@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
-import { profile, socials } from "@/lib/data";
+import { profile, siteUrl, socials } from "@/lib/data";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -14,8 +14,9 @@ const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://prabhatk.tech";
 const title = `${profile.name} — ${profile.tagline}`;
+
+const images = [{ url: "/share.png", width: 1200, height: 630, alt: `${title}, ${profile.location}` }];
 
 export const viewport: Viewport = {
   themeColor: [
@@ -51,6 +52,7 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
   openGraph: {
+    images,
     title,
     description: profile.summary,
     url: siteUrl,
@@ -59,6 +61,7 @@ export const metadata: Metadata = {
     locale: "en_SG",
   },
   twitter: {
+    images,
     card: "summary_large_image",
     title,
     description: profile.summary,

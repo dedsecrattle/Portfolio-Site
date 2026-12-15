@@ -4,7 +4,7 @@ Neobrutalist, tech-savvy personal portfolio. Single-page, static, light and
 dark themes, with a terminal-flavoured hero (boot intro, typewriter, glitch).
 Paper background, heavy ink borders, hard offset shadows, flat colour blocks.
 
-**Live:** [prabhatk.tech](https://prabhatk.tech)
+**Live:** [prabhat.site](https://prabhat.site)
 
 ## Stack
 
@@ -31,11 +31,10 @@ Section accents: lime (brand), blue, pink, yellow, purple, orange.
 
 ## Link previews (Open Graph)
 
-The share image is a static file, [`src/app/opengraph-image.png`](src/app/opengraph-image.png)
-(1200×630, alt text in `opengraph-image.alt.txt`). It is static on purpose: the host
-serves files by extension, and an extension-less generated image is sent without an
-image content type, which makes WhatsApp and Facebook drop the preview. If you change
-the name or tagline, replace the PNG. After deploying, re-scrape at
+The build generates a 1200×630 [share image](src/app/share.png/route.tsx) from the
+profile and site URL in `src/lib/data.ts`. The exported file keeps its `.png`
+extension so Hostinger serves it with the correct content type.
+After deploying, re-scrape at
 https://developers.facebook.com/tools/debug/ to clear Facebook's and WhatsApp's cache.
 
 ## Editing content
