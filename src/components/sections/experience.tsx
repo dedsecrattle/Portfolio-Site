@@ -5,7 +5,7 @@ import { experience } from "@/lib/data";
 
 export function Experience() {
   return (
-    <section id="experience" className="mx-auto max-w-5xl px-6 py-16">
+    <section id="experience" className="mx-auto max-w-6xl px-6 py-16">
       <SectionHeading n="04" title="Experience" color="bg-nb-pink" />
       <ol className="relative ml-2 border-l-[3px] border-ink pl-8 sm:ml-4">
         {experience.map((e, i) => (

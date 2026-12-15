@@ -13,7 +13,7 @@ const links = [
 export function Nav() {
   return (
     <header className="sticky top-0 z-50 border-b-[3px] border-ink bg-background">
-      <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
+      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <Link
           href="#top"
           className="nb-hover flex items-center border-2 border-ink bg-brand px-3 py-1 font-mono text-lg font-bold text-on-accent shadow-nb sm:text-xl"

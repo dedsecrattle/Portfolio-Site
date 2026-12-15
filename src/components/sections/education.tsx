@@ -4,7 +4,7 @@ import { education } from "@/lib/data";
 
 export function Education() {
   return (
-    <section id="education" className="mx-auto max-w-5xl px-6 py-16">
+    <section id="education" className="mx-auto max-w-6xl px-6 py-16">
       <SectionHeading n="05" title="Education" color="bg-nb-purple" />
       <div className="grid gap-6 md:grid-cols-2">
         {education.map((ed, i) => (

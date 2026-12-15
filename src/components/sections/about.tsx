@@ -6,7 +6,7 @@ import { experience, profile } from "@/lib/data";
 export function About() {
   const current = experience[0];
   return (
-    <section id="about" className="mx-auto max-w-5xl px-6 py-16">
+    <section id="about" className="mx-auto max-w-6xl px-6 py-16">
       <SectionHeading n="01" title="About" color="bg-brand" />
       <div className="grid gap-6 lg:grid-cols-3">
         <Card className="lg:col-span-2">

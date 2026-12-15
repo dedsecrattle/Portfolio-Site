@@ -66,7 +66,7 @@ const groupStyle = [
 
 export function Skills() {
   return (
-    <section id="skills" className="mx-auto max-w-5xl px-6 py-16">
+    <section id="skills" className="mx-auto max-w-6xl px-6 py-16">
       <SectionHeading n="02" title="Skills" color="bg-nb-blue" />
       <div className="grid gap-6 sm:grid-cols-2">
         {skills.map((s, gi) => {

@@ -1,3 +1,4 @@
+import { SectionArt } from "@/components/section-art";
 import { BackToTop } from "@/components/back-to-top";
 import { BootScreen } from "@/components/boot-screen";
 import { Cursor } from "@/components/cursor";
@@ -18,6 +19,7 @@ export default function Home() {
   return (
     <>
       <Cursor />
+      <SectionArt />
       <BootScreen />
       <Nav />
       <main className="flex-1">
@@ -45,7 +47,7 @@ export default function Home() {
         <Contact />
       </main>
       <footer className="border-t-[3px] border-ink bg-card">
-        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-2 px-6 py-6 font-mono text-xs font-bold uppercase tracking-wide sm:flex-row">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-6 py-6 font-mono text-xs font-bold uppercase tracking-wide sm:flex-row">
           <span>
             © {new Date().getFullYear()} {profile.name}
           </span>

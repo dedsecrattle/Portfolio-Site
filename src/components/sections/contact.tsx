@@ -5,7 +5,7 @@ import { socials } from "@/lib/data";
 
 export function Contact() {
   return (
-    <section id="contact" className="mx-auto max-w-5xl px-6 py-16 pb-28">
+    <section id="contact" className="mx-auto max-w-6xl px-6 py-16 pb-28">
       <SectionHeading n="07" title="Get in touch" color="bg-brand" />
       <div className="relative border-2 border-ink bg-brand p-8 text-on-accent shadow-nb-lg sm:p-12">
         <span className="bg-hatch absolute right-0 top-0 hidden h-full w-16 border-l-2 border-ink opacity-30 sm:block" aria-hidden />

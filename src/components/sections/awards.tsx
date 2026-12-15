@@ -6,7 +6,7 @@ const tints = ["bg-nb-orange", "bg-nb-yellow", "bg-brand", "bg-nb-blue", "bg-nb-
 
 export function Awards() {
   return (
-    <section id="awards" className="mx-auto max-w-5xl px-6 py-16">
+    <section id="awards" className="mx-auto max-w-6xl px-6 py-16">
       <SectionHeading n="06" title="Awards & Achievements" color="bg-nb-orange" />
       <div className="divide-y-2 divide-ink border-2 border-ink bg-card shadow-nb">
         {awards.map((a, i) => (
